@@ -1,0 +1,17 @@
+/* Mobil: uppgiften och hela övningsmobilen ryms på samma skärm. Sidan rullar till uppgiften när ett steg börjar. */
+@media (width <= 680px) and (height >= 560px) {
+  .exercise { min-height: calc(100dvh + 5.3rem); }
+  .exercise .simulator { flex: 1 1 auto; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  .exercise .phone-wrap { flex: 1 1 auto; display: flex; justify-content: center; }
+  .exercise .phone { display: flex; flex-direction: column; }
+  .exercise .phone .display { flex: 1 1 auto; min-height: 380px; overflow: clip; }
+  /* Bakåt och Hem följer med när innehållet är långt */
+  .exercise .phone-nav { position: sticky; bottom: 0; z-index: 2; background: #fff; }
+  /* Berömmet från förra steget lämnar plats när ledtråden öppnas */
+  .exercise .task:has(.visible-hint) .feedback.good { display: none; }
+  .exercise .notification { margin-block: 10px; }
+  .exercise .phone-card { margin-block: 8px; padding-block: 11px; }
+  .exercise .phone-btn { margin-top: 8px; }
+  .exercise .on-call .phone-card { margin-top: 16px; }
+  .exercise .app-grid { gap: 4px; padding-block: 8px 6px; }
+}
