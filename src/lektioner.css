@@ -1,0 +1,321 @@
+/* Typografi i hela appen */
+h1,h2,h3,h4,.brand,.lesson-name strong{letter-spacing:-.022em;word-spacing:.04em}
+.hero h1,.finish h1{letter-spacing:-.028em}
+.finish>p{text-wrap:balance}.tip p{text-wrap:pretty}
+/* Mobilen */
+.phone{--sheet:#f3f6fb;--edge:#e2e8f1;--pad:15px}
+.phone-view[class*=s-]{display:flex;flex-direction:column;padding:6px var(--pad) 0;font-size:1.02rem;line-height:1.45}
+.phone-view p{margin:0}
+.phone small{display:block;font-size:.95rem;color:var(--muted);font-weight:450;line-height:1.35}
+.display.grey{background:var(--sheet)}
+.display:has(.panel):not(.wallpaper,.grey){background:linear-gradient(#fff 50%,var(--sheet) 50%)}
+.display:has(.panel):not(.wallpaper,.grey) :is(.phone-status,.phone-view){background:#fff}
+.exercise .display.grey .phone-nav,.exercise .display:has(.panel) .phone-nav{background:var(--sheet);border-top-color:var(--edge)}
+.phone .phone-nav button{background:#e4edfb;min-height:46px;border-radius:14px}
+.phone-view h3{margin:0}
+.phone-view h3.big{margin:12px 4px 14px;font-size:1.5rem;font-weight:760}
+.phone-view h4{margin:0 5px 8px;font:500 .95rem/1.3 "DM Sans Variable",sans-serif;letter-spacing:0;color:var(--muted)}
+.phone .phone-btn{min-height:54px;margin-top:14px;border-radius:17px;font-size:1.06rem}
+.phone .phone-btn.light{background:#e4edfb}
+.phone button:active{transform:scale(.985)}
+.phone button:focus-visible{outline-offset:-3px;box-shadow:none}
+/* Grupperade listor */
+.group,.list{margin:0;padding:0;list-style:none;overflow:hidden;background:#fff;border-radius:20px;box-shadow:0 1px 2px #1029470f,0 0 0 1px var(--edge)}
+.row{display:flex;align-items:center;gap:12px;width:100%;min-height:66px;padding:11px 13px}
+.row+.row,.fact+.fact{border-top:1px solid #e8edf4}
+.row>span:not(.person,.avatar){flex:1;min-width:0}
+.row strong{display:block;font-size:1.08rem;font-weight:650}
+.row>svg:last-child{width:19px;color:#7f8fa3}
+.phone .row:hover,.phone .list button:hover,.phone .two button:hover{filter:none;background:#eaf2ff}
+.fact{padding:13px 16px}.fact strong{display:block;font-size:1.12rem;font-weight:680;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.fact strong+small{margin-top:2px}.fact.other strong{color:#8a4b00}
+.fact .positive{display:flex;align-items:center;gap:7px;margin:3px 0;color:var(--teal);font-size:1.22rem}
+.fact .positive svg{width:22px}
+.phone mark{padding:2px 1px;border-radius:5px;background:#ffe08a;color:#3d2c00}.phone mark.right{background:#c9efdc;color:#0c5943}
+.empty{padding:26px 10px;text-align:center;color:var(--muted)}
+.profile{padding:14px 0 18px;text-align:center}.profile h3{margin:9px 0 1px;font-size:1.4rem}.profile p{color:var(--muted)}
+.profile :is(.person,.avatar){margin-inline:auto}.person.large{width:62px;height:62px}.person.large svg{width:30px;height:30px}.avatar.large{margin-block:0}
+/* Sms */
+.thread{display:flex;align-items:center;justify-content:center;gap:9px;align-self:stretch;min-height:56px;padding:0 6px 8px;border-bottom:1px solid var(--line);font-size:1.08rem;line-height:1.25}
+.thread b{font-weight:680}.thread .person{width:38px;height:38px}.thread>svg{width:17px;color:#7f8fa3;margin-left:-4px}
+.thread small{font-size:.9rem}
+.phone .message-date{margin:12px auto 10px;font-size:.92rem;color:var(--muted)}
+.phone .bubble{align-self:flex-start;max-width:94%;margin:0 0 8px;padding:13px 15px;border-radius:21px 21px 21px 6px;overflow-wrap:break-word}
+.phone .bubble.mine{align-self:flex-end;border-radius:21px 21px 6px 21px;background:#1455cf;color:#fff}
+.case-link{display:block;margin-top:5px;color:#0b3f9f;text-decoration:underline;text-underline-offset:2px;font-weight:550}
+.phone .bubble.read{padding:10px 11px;line-height:1.3}
+.word{position:relative;display:inline-flex;align-items:center;min-height:38px;padding:0 4px;border-radius:9px;text-align:left;line-height:1.36;text-decoration:underline;text-decoration-color:#a9b7c8;text-decoration-thickness:1.5px;text-underline-offset:5px}
+.word+.word{margin-left:1px}.word:hover{background:#dfe6ef}
+.word[aria-pressed=true]{margin-right:-5px;margin-left:0;padding-right:9px;background:#ffe08a;color:#3d2c00;text-decoration-color:#9a6b00;box-shadow:inset 0 0 0 1px #e3b64a}
+.word i{position:absolute;z-index:1;top:-8px;right:-5px;display:grid;place-items:center;width:19px;height:19px;border-radius:50%;background:#7a5200;color:#fff;box-shadow:0 0 0 2px #ecf0f5}
+.word i svg{width:12px;height:12px;stroke-width:3.5px}
+/* Panelen */
+.panel{margin:auto calc(var(--pad)*-1) 0;padding:18px 16px 16px;background:var(--sheet);border-radius:26px 26px 0 0;box-shadow:0 -1px 0 #dfe6f0,0 -14px 30px -18px #10294740}
+.grey .panel{background:#fff;border-radius:26px;margin:auto 0 12px;box-shadow:0 1px 2px #1029470f,0 0 0 1px var(--edge),0 12px 26px -18px #10294766}
+:is(.bubble,.group,.request-card,.case,.phone-btn)+.panel{position:relative}
+.phone-view>.panel{margin-top:auto}.phone-view>:not(.panel):has(+.panel){margin-bottom:18px}
+.phone .panel h3{margin:0 4px 12px;font-size:1.16rem;font-weight:720}
+.list li+li button{box-shadow:inset 0 1px #e8edf4}
+.list button{display:flex;align-items:center;gap:13px;width:100%;min-height:52px;padding:9px 15px;font-size:1.06rem;font-weight:600;line-height:1.3}
+.list svg{width:22px;height:22px;color:var(--blue)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,6rem),1fr));gap:10px}
+.two button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;min-height:100px;padding:14px 6px;border-radius:20px;background:#fff;box-shadow:0 1px 2px #1029470f,0 0 0 1px var(--edge);font-size:1.04rem;font-weight:650;line-height:1.25;text-align:center}
+.two svg{width:28px;height:28px;color:var(--blue)}
+.grey .panel .two button{background:#f3f7fd}
+.panel .phone-btn{margin-top:16px}
+.answer{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;min-height:3em;font-size:1.04rem;line-height:1.45;text-align:left}
+.answer strong{display:block;font-family:var(--display);font-size:1.16rem;font-weight:720;letter-spacing:-.02em;margin-bottom:2px}
+.dot{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#147a5e;color:#fff}
+.dot svg{width:18px;height:18px;stroke-width:3px}
+.is-note .dot{background:#ffd873;color:#5a3d00}.is-note .dot svg{width:22px;height:22px;stroke-width:2.2px}
+.panel .found{display:flex;align-items:center;justify-content:center;gap:9px;margin:14px 0 0;font-size:.95rem;color:var(--muted)}
+.found:first-child{margin-top:2px}
+.count{display:flex;gap:5px}.count span{width:9px;height:9px;border-radius:50%;background:#cdd7e4}.count .on{background:#c98a00}
+/* Hemskärmen */
+.phone-view.s-home{padding:0 14px}
+.home-screen{flex:1}
+.home-note{width:100%;margin:20px 0 14px}
+.home-note .panel{margin:0;padding:15px 16px;background:#fffffff5;color:var(--ink);border-radius:22px;box-shadow:0 8px 24px #0a254433}
+.home-note .answer{min-height:0}
+.app-grid button:active{transform:scale(.95)}
+/* Webbsidor och Mitt ID */
+.url-bar{display:flex;align-items:center;justify-content:center;gap:9px;min-height:46px;margin-top:6px;padding:9px 14px;border-radius:16px;background:#e9eef4;font-size:1.02rem;font-weight:550;line-height:1.35;overflow-wrap:break-word}
+.url-bar svg{width:18px;height:18px;color:var(--muted)}
+.page{padding:34px 4px 10px;text-align:center}.page p{margin-block:12px 24px}.page .site-name{font-size:1.5rem}
+.request-card{padding:22px 16px;text-align:center;background:#fff;border-radius:22px;box-shadow:0 1px 2px #1029470f,0 0 0 1px var(--edge)}
+.request-card p{color:var(--muted)}.request-card strong{display:block;font-size:1.22rem;font-weight:700}
+.request-card strong+p{margin-top:8px}.request-card b{display:block;margin-top:4px;font-family:var(--display);font-size:1.7rem;letter-spacing:-.03em}
+.seal{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 12px;border-radius:15px;background:linear-gradient(#148f99,#00585e);color:#fff}.seal svg{width:32px;height:32px}
+/* Samtal */
+.speech{display:flex;gap:12px;padding:16px 17px;border-radius:22px;background:#fff;color:#152f4c;line-height:1.47;font-size:1.06rem}
+.case .speech{background:#ecf0f5}.case .call-icon{width:42px;height:42px;flex:none}.case .call-icon svg{width:21px}
+.call-top{margin:auto 0 22px;padding-top:10px;text-align:center}.call-top .call-icon{margin:0 auto 12px;width:64px;height:64px}.call-top p{color:#c9dcf0}.on-call .phone-view .call-top h3{margin:0;font-size:1.5rem}
+.call-actions{margin:auto 0 16px;padding-top:18px}
+.phone .phone-btn.glass{background:#ffffff26;color:#fff;box-shadow:inset 0 0 0 1px #ffffff40}
+.phone .phone-btn.reject{background:#a51b2b;border:0}
+.scene{margin:0 4px 14px!important;font-size:1.06rem;text-wrap:pretty}.s-judge .thread.plain{min-height:44px}
+@media (width<=375px){.phone{--pad:10px}}
+@media (prefers-reduced-motion:no-preference){
+.panel{animation:p-up .42s cubic-bezier(.2,.9,.25,1)}.answer{animation:p-in .3s ease-out}.word i{animation:p-pop .32s cubic-bezier(.3,1.6,.5,1)}
+.case,.bubble.pop,.bubble.mine{animation:p-pop .36s cubic-bezier(.2,1.1,.4,1) backwards;transform-origin:0 100%}.bubble.mine{transform-origin:100% 100%}.bubble.pop{animation-delay:.55s}
+@keyframes p-up{0%{transform:translateY(36px);opacity:0}}@keyframes p-in{0%{transform:translateY(6px);opacity:0}}@keyframes p-pop{0%{transform:scale(.88);opacity:0}}}
+/* Aviseringen landar: mobilen skakar till och ett ljus går ett varv runt kanten */
+@property --varv{syntax:"<angle>";inherits:false;initial-value:0deg}
+.phone .notification{position:relative}
+@media (prefers-reduced-motion:no-preference){
+.notification.fresh{animation:n-land .55s cubic-bezier(.2,1.25,.35,1)}
+.notification.fresh::after{content:"";position:absolute;inset:-2px;border-radius:22px;padding:3px;pointer-events:none;opacity:0;background:conic-gradient(from var(--varv),#0000 0 52%,#7cc4ff 66%,#1455cf 78%,#8ff0cf 88%,#ffe08a 95%,#fff 98%,#0000);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:n-varv 1.5s .3s cubic-bezier(.45,.05,.35,1)}
+.phone:has(.notification.fresh){animation:n-skak .42s .05s linear}
+.call-icon.ringing{animation:n-ring 1.15s .3s ease-out 2}
+@keyframes n-land{0%{transform:translateY(-46px) scale(.94);opacity:0}}
+@keyframes n-varv{0%{--varv:0deg;opacity:0}12%{opacity:1}80%{opacity:1}100%{--varv:360deg;opacity:0}}
+@keyframes n-skak{0%,100%{transform:none}15%{transform:translateX(-2px) rotate(-.25deg)}35%{transform:translateX(2px) rotate(.25deg)}55%{transform:translateX(-1.5px)}75%{transform:translateX(1px)}}
+@keyframes n-ring{0%{box-shadow:0 0 0 0 #d5eaff8c}100%{box-shadow:0 0 0 30px #d5eaff00}}}
+/* Tydliga besked och hjälp att välja */
+.panel.tint-good{background:#e6f6ee}.panel.tint-note{background:#fff3d2}
+.display:has(.tint-good):not(.wallpaper,.grey){background:linear-gradient(#fff 50%,#e6f6ee 50%)}.display:has(.tint-note):not(.wallpaper,.grey){background:linear-gradient(#fff 50%,#fff3d2 50%)}
+.grey .panel.tint-good,.home-note .panel.tint-good{background:#e9f8f0}.grey .panel.tint-note,.home-note .panel.tint-note{background:#fff5da}
+.tint-good .answer strong{color:#0c5943}.tint-note .answer strong{color:#6b4600}
+.tint-good .found,.tint-note .found{color:#33475c}
+.panel .answer strong{font-size:1.24rem}
+.panel-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2px 10px;margin:-6px 0 8px}
+.phone .panel .panel-head h3{margin:0 0 0 4px}
+.helper{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 10px;border-radius:12px;color:var(--strong);font-size:1rem;font-weight:650}
+.helper svg{width:19px;height:19px}.phone .helper:hover{filter:none;background:#e1ebfb}
+.ask small{margin:0 4px 4px}.phone .panel .ask h3{margin:0 4px 16px;font-size:1.24rem;line-height:1.3;text-wrap:balance}
+.ask h3:focus,.advice:focus{outline:none;box-shadow:none}
+.yesno{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.yesno button{min-height:58px;border-radius:18px;background:#fff;box-shadow:0 1px 2px #1029470f,0 0 0 1px var(--edge);font-size:1.12rem;font-weight:700;text-align:center;color:var(--strong)}
+.phone .yesno button:hover{filter:none;background:#eaf2ff}.grey .panel .yesno button{background:#f3f7fd}
+.phone .advice{display:flex;gap:10px;align-items:flex-start;margin:0 0 14px;padding:12px 13px;border-radius:16px;font-size:1.02rem;line-height:1.4}
+.advice svg{width:22px;height:22px;margin-top:1px}.advice.stop{background:#ffe7ac;color:#4f3500}.advice.fine{background:#d6f1e3;color:#0c4f3c}
+.result{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,6rem),1fr));gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.result li{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;align-content:center;gap:1px 7px;min-height:58px;padding:8px 10px;border-radius:15px;background:#ffffff80;color:#3a4d64;font-size:.98rem;font-weight:600;line-height:1.2}
+.result li:not(.ok,.miss){grid-template-columns:1fr;text-align:center}
+.result svg{width:20px;height:20px;stroke-width:3px;grid-row:span 2}.result small{grid-column:2;font-size:.88rem}
+.result .ok{background:#fff;color:#0c5943;box-shadow:inset 0 0 0 2px #1a8a69}.result .miss{background:#fff;color:#6b4600;box-shadow:inset 0 0 0 2px #cf9a1c}
+.outcome{width:100%;max-width:26rem;margin:18px auto;padding:0;list-style:none;border-radius:18px;background:#fff;box-shadow:0 0 0 1px #e2e8f1}
+.outcome li{display:flex;align-items:center;gap:11px;padding:13px 16px;text-align:left}.outcome li+li{border-top:1px solid #e8edf4}
+.outcome span{flex:1}.outcome b{font-weight:700}.outcome svg{width:22px;height:22px;stroke-width:2.6px}.outcome .ok svg,.outcome .ok b{color:#0a5640}.outcome .miss svg,.outcome .miss b{color:#664300}
+.finish .outcome+*{margin-top:0}
+.hint-panel[hidden]{display:none}
+/* Läsbart för alla: ingen text under 16 px, inga tryckytor under 48 px */
+.instructions .eyebrow,.finish .eyebrow,.intro .eyebrow,.eyebrow{font-size:1rem;letter-spacing:.01em;text-transform:none;font-weight:650}
+.meta,.progress-info,.sim-note,.reassure,footer,.task-top,.hint,.reset,.back,.node,.repeat,.lesson-name>span:last-child,.phone small,.phone .message-date,.panel .found,.result small,.notice-header,.app-grid button,.result li{font-size:1rem}
+.phone .phone-status{font-size:1rem}
+.hint,.reset,.back,.repeat,footer a,.helper,.sms-link,.phone .phone-nav button,.site-header .brand{min-height:48px}
+.back,footer a,.site-header .brand{display:inline-flex;align-items:center}
+.phone .sms-link{display:flex;align-items:center;min-height:48px;margin-bottom:-8px}
+.task h2{font-size:1.24rem;line-height:1.35}
+.word{min-height:42px}
+.node{line-height:1}
+.phone h4{font-size:1rem}
+/* Ord under ikonerna på mobilen */
+@media (width<=680px){
+.nav{min-height:76px;gap:6px}.tools{gap:0;margin-right:-8px}
+.tools button[aria-label],.tools>button,.type-panel>button{flex-direction:column;justify-content:center;gap:3px;min-width:58px;min-height:58px;padding:5px 4px;font-size:1rem;line-height:1.1}
+.tools>button span,.type-panel>button>span{display:block!important;position:static;width:auto;height:auto;clip:auto;clip-path:none;margin:0;overflow:visible;font-size:1rem;font-weight:600;letter-spacing:-.01em}
+.type-panel>button>span{font-size:0}.type-panel>button>span::after{content:attr(data-kort);font-size:1rem}
+.type-panel>button>svg{display:none}.tools b{height:24px;display:grid;place-items:center}.tools b::before{font-size:1.3rem}
+.brand{font-size:1.24rem;line-height:1.05;white-space:normal;max-width:9.2rem}
+}
+@media (width<=375px){.brand img{width:32px}.tools>button,.type-panel>button,.tools button[aria-label]{min-width:52px}}
+.switch{display:flex;align-items:center;gap:10px;width:100%;min-height:58px;margin:4px 0 18px;padding:8px 14px;border-radius:16px;background:#f3f6fb;font-size:1.06rem;font-weight:600}
+.switch span{flex:1}.switch b{font-weight:650;color:#3a4d64}
+.switch i{position:relative;flex:none;display:block;width:54px;height:32px;border-radius:20px;background:#75869a;transition:background .2s}.switch i::after{content:"";position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:#fff;transition:left .2s}
+.switch[aria-checked=true] i{background:#147a5e}.switch[aria-checked=true] i::after{left:25px}
+/* Tvekar man länge vinkar hjälpen lite försiktigt */
+@media (prefers-reduced-motion:no-preference){.helper{animation:n-vink 1.6s 14s ease-in-out 2}@keyframes n-vink{50%{background:#cfe0ff;transform:scale(1.05)}}}
+@media (forced-colors:active){.panel,.group,.list,.two button,.yesno button,.result li,.phone-btn,.bubble,.outcome,.switch{border:1px solid}}
+/* Kontrast minst 7:1 */
+:root{--muted:#3a4d64;--blue:#0f49b5;--strong:#0b3f9f;--teal:#0c5242}
+.sms-link{color:#0b3f9f}.reset{color:var(--muted)}.phone .bubble.mine{background:#0f49b5}
+/* Karin och samtalet */
+.karin{display:inline-flex;align-items:center;gap:11px;min-height:56px;margin:10px 0 0;padding:6px 18px 6px 7px;border-radius:30px;background:#fff;box-shadow:0 0 0 1.5px #c9d6e6;text-align:left;line-height:1.2}
+.karin b{display:block;font-weight:680}.karin small{display:block;font-size:1rem;color:var(--muted)}
+.karin[aria-pressed=true]{background:#e6f6ee;box-shadow:0 0 0 2px #147a5e}
+.karin-face{position:relative;display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:linear-gradient(#148f99,#00585e);color:#fff;font:750 1.3rem/1 var(--display)}
+.karin-face i{position:absolute;inset:-4px;border-radius:50%;border:2px solid #147a5e;opacity:.35}
+.karin+.hint-panel{margin-top:4px}
+.caller{display:grid;gap:10px}.speech.pushy{background:#ffe7ac;color:#3d2c00}
+.call-actions.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,7.4rem),1fr));gap:12px}.call-actions.pair .phone-btn{margin:0;min-height:62px}
+.phone .phone-btn.accept{background:#0a5a41}
+@media (prefers-reduced-motion:no-preference){.karin-face i{animation:k-puls 1.8s ease-out infinite}@keyframes k-puls{0%{transform:scale(.92);opacity:.7}100%{transform:scale(1.22);opacity:0}}.speech.pushy{animation:p-pop .36s cubic-bezier(.2,1.1,.4,1)}}
+/* Knapparna syns direkt och flyttar sig aldrig när bedragaren blir otålig */
+.phone-view.s-ringing .call-top{margin:6px 0 20px}.phone-view.s-ringing .call-actions{margin:0 0 auto;padding-top:0}
+.phone-view.s-incoming{position:relative}.phone-view.s-incoming .call-top{margin-top:8px}
+.speech.pushy{position:absolute;z-index:3;top:4px;left:15px;right:15px;padding:12px 16px;box-shadow:0 10px 26px #0005}
+.phone-view.s-incoming:has(.pushy) .call-icon{visibility:hidden}
+/* Karin och ledtråden på samma rad */
+.task{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}.task>div[aria-live]{flex:1 0 100%}
+.karin-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:10px}
+.karin-row .karin{margin:0;min-height:48px;gap:9px;padding:4px 16px 4px 5px;font-weight:680;font-size:1rem}
+.karin-face{width:38px;height:38px;font-size:1.15rem}
+.task .hint-panel,.karin+.hint-panel{margin-top:10px}.task .hint{margin-left:0}
+.task .hint-panel.visible-hint{flex:1 0 100%}
+.again{display:inline-flex;align-items:center;gap:7px;min-height:48px;padding:0 12px;border-radius:14px;color:var(--strong);font-weight:650;font-size:1rem}.again svg{width:19px;height:19px}.again:hover{background:#e8f1ff}
+/* Välkommen */
+.welcome{max-width:520px;margin:0 auto;padding:18px 0 40px}
+.welcome-top{display:flex;align-items:center;gap:12px;color:var(--strong);font-weight:680}.welcome-top .segments{flex:0 1 130px}
+.skip-intro{margin-left:auto;min-height:48px;padding:0 10px;border-radius:12px;color:var(--strong);font-weight:650;font-size:1rem}.skip-intro:hover{background:#e8f1ff}
+.welcome-say{display:flex;gap:16px;align-items:flex-start;margin-top:12px}
+.karin-face.big{width:64px;height:64px;font-size:1.9rem;box-shadow:0 6px 16px #00585e33}
+.welcome h1{margin:2px 0 6px;font-size:clamp(1.55rem,6.6vw,2.1rem);line-height:1.18;letter-spacing:-.03em;font-weight:800;outline:0}
+.welcome-say p{margin:0;font-size:1.2rem;line-height:1.45}
+.welcome-do{display:grid;gap:12px;margin-top:22px}
+.welcome .primary{width:100%;min-height:60px;margin:0;font-size:1.15rem}.welcome .primary svg{width:23px;height:23px}
+.soft{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:56px;padding:10px 18px;border-radius:15px;background:#fff;box-shadow:inset 0 0 0 1.5px #b9c9dd;color:var(--strong);font-weight:680;font-size:1.08rem}.soft svg{width:20px;height:20px}.soft:hover{background:#eef5ff}
+.replay{margin-bottom:12px}
+.welcome-note{margin:8px 0 0;color:var(--muted);font-size:1.02rem;line-height:1.45}.welcome-note .again{display:flex;margin:2px 0 0 -12px}
+.sizes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.sizes button{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;min-height:112px;padding:12px 4px;border-radius:18px;background:#fff;box-shadow:inset 0 0 0 1.5px #c0cede;font-weight:650;line-height:1.15;font-size:1rem}
+.sizes b{font:800 24px/1 var(--display)}.sizes button[aria-checked=true]{background:#e9f2ff;box-shadow:inset 0 0 0 3px var(--blue);color:var(--strong)}
+.sizes svg{position:absolute;top:8px;right:8px;width:21px;height:21px;padding:3px;border-radius:50%;background:var(--blue);color:#fff;stroke-width:3.4}
+.phone.mini{margin:0 auto}.phone.mini .display{min-height:250px}
+.welcome.step-3 .hint-panel{margin:0}.welcome.step-3 .hint{background:#eff5ff;padding:0 18px;min-height:60px;font-size:1.15rem;margin:0}.welcome.step-3 .visible-hint .hint{background:0 0}.welcome #hint p{margin:0;font-size:1.08rem}
+@media (prefers-reduced-motion:no-preference){.notification.nudge{animation:w-nudge .5s ease}@keyframes w-nudge{30%{transform:scale(1.045)}60%{transform:scale(.99)}}.welcome-say,.welcome-do{animation:w-in .4s cubic-bezier(.2,.8,.3,1) both}.welcome-do{animation-delay:.08s}@keyframes w-in{from{opacity:0;transform:translateY(8px)}}.welcome.step-3 [aria-expanded=false]{animation:n-vink 1.6s 7s ease-in-out 2}}
+.welcome-top span:first-child,.skip-intro{white-space:nowrap}.welcome-top .segments{min-width:0}.welcome-top .segments .filled{background:var(--blue)}.sizes button{text-align:center}.help .replay{margin:0 0 6px}
+.phone.mini .notification{background:#fff}.help .replay{margin:0 0 16px}
+.phone .display .notification:hover{filter:none!important}
+/* Kapitel 2: AI-chatten */
+.lessons-head h2 small{display:block;margin-bottom:3px;color:var(--strong);font-size:1.0625rem;font-weight:680;letter-spacing:0}
+.lessons+.lessons{margin-top:44px}
+.ai-head{gap:11px}.ai-head .app-icon{width:42px;height:42px;border-radius:12px;flex:none}.ai-head .app-icon svg{width:27px;height:27px}.ai-head small{display:block}
+.phone .bubble.ai{background:#efe9fd;color:#24164a}.bubble.ai mark{background:#ffe08a;color:#3d2c00;border-radius:5px;padding:0 3px;font-weight:680}
+.bubble.still{animation:none!important}
+.thinking{display:inline-flex;gap:6px;align-items:center;min-height:48px}.thinking i{width:9px;height:9px;border-radius:50%;background:#6a3bc4}
+.write h3{margin-top:0}.phrases button{justify-content:flex-start;text-align:left}.phone .phrases button[aria-pressed=true]{background:#e4eeff;box-shadow:inset 0 0 0 2.5px var(--blue);color:var(--strong)}
+.composer{display:grid;gap:10px;margin-top:12px;padding:10px;border-radius:20px;background:#fff;box-shadow:inset 0 0 0 1.5px #8fa1b8}
+.composer p{min-height:1.5em;margin:4px 6px 0;line-height:1.4}.composer .ghost{color:var(--muted)}.composer .phone-btn{margin:0}.composer .phone-btn:disabled{background:#dfe6ef;color:#44546a;box-shadow:none;transform:none;filter:none;cursor:default}
+.phone .bubble.edit{display:grid;gap:4px;max-width:100%;padding:10px;background:#0f49b5}.edit .word{width:100%;min-height:48px;padding:7px 10px;color:#fff;text-decoration:none;background:#ffffff1f}.edit .word:hover{background:#ffffff33}.edit .word[aria-pressed=true]{margin:0;padding:7px 10px;background:#ffe08a;color:#3d2c00;box-shadow:none}.edit s{text-decoration-thickness:2px}
+@media (prefers-reduced-motion:no-preference){.bubble.ai{animation:p-pop .36s cubic-bezier(.2,1.1,.4,1) backwards;transform-origin:0 100%}.thinking i{animation:ai-dot 1s infinite ease-in-out}.thinking i:nth-child(2){animation-delay:.15s}.thinking i:nth-child(3){animation-delay:.3s}@keyframes ai-dot{40%{transform:translateY(-5px);opacity:.6}}}
+.phone .ai-head{margin-bottom:12px}.panel .answer+.list{margin-top:14px}.edit .word{background:#00000026}.edit .word:hover{background:#00000040}
+.phone .edit .word[aria-pressed=true]:hover{background:#ffd666;color:#3d2c00}@media (hover:none){.edit .word:not([aria-pressed=true]):hover{background:#00000026}}
+/* Svaret skrivs fram */
+.writing span[aria-hidden]>span{opacity:0;transition:opacity .22s}.writing span[aria-hidden]>.on{opacity:1}
+
+/* Hjälp */
+.help-tools{margin:4px 0 14px}.help-tools p{margin:0 0 8px;font-weight:680}.help-tools .sizes button{min-height:86px}.help-tools .restart{margin-top:12px}
+body:not(:has(.exercise)) .restart{display:none}
+.task-name,.nav-help{display:none}
+/* En lugn lektion i mobilen: uppgiften, hjälpen och mobilen. Inget mer. */
+@media (max-width:800px){
+body:has(.exercise) .site-header{display:none}
+.exercise-nav{min-height:52px;margin:0}.exercise-nav .reset{display:none}
+.nav-help{display:inline-flex;align-items:center;gap:7px;min-height:48px;padding:0 6px;color:var(--strong);font-weight:650;font-size:1rem}.nav-help svg{width:21px;height:21px}
+.exercise .lesson-heading{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%)}
+.task .task-top{display:flex;align-items:center;gap:12px;margin:0}
+.task-name{display:block;color:var(--muted);font-weight:650}.task-step{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.task-top .segments{margin-left:auto}
+.task h2{margin:6px 0 0;font-size:1.36rem;line-height:1.3;font-weight:720;letter-spacing:-.015em}
+.exercise .phone-time,.exercise .phone-date{display:none}
+.exercise .home-screen{padding-top:12px}.exercise .app-grid{margin:14px auto auto;order:0}.exercise .home-note{margin:4px 0 0}
+}
+@media (max-width:800px){.task h2{min-height:2.6em}}
+.phone .bubble.thinking{min-width:0;padding:0 18px;min-height:50px}
+/* Allt på en skärm: mobilen ska synas hel utan att man scrollar */
+@media (max-width:800px){
+body:has(.exercise) footer,.exercise .sim-note{display:none}
+body:has(.exercise) .wrapper{padding-bottom:0}
+.exercise-nav{min-height:48px}
+.task .task-top{gap:0;height:7px}.task-name{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.task-top .segments{width:100%;margin:0;gap:6px}.task-top .segments>*{flex:1;height:5px}
+.task h2{margin-top:9px;font-size:1.26rem;line-height:1.26;min-height:2.52em}
+.exercise .karin-row{margin-top:5px}.exercise .hint-panel{margin-top:5px}
+.exercise,.exercise .simulator,.exercise .instructions{gap:0;margin:0;padding:0}.exercise .simulator{margin-top:7px}
+.exercise .phone .display{min-height:clamp(380px,calc(100dvh - 196px),462px)}
+.exercise .phone-status{min-height:34px;padding-top:5px;padding-bottom:0}.exercise .phone-status .camera{height:20px;width:66px}
+.exercise .home-line{margin:7px auto 6px}
+.exercise .phone-view[class*=s-]{padding-top:2px;line-height:1.38}
+.exercise .thread{min-height:42px;padding-bottom:5px}.exercise .thread .person{width:32px;height:32px}.exercise .ai-head .app-icon{width:34px;height:34px}.exercise .ai-head{margin-bottom:8px}.exercise .ai-head small{display:none}
+.exercise .s-sms .message-date{height:0;margin:9px 0 0;overflow:hidden}
+.exercise .bubble{margin-bottom:6px;padding:9px 13px;line-height:1.36}
+.exercise .phone-view>:not(.panel):has(+.panel){margin-bottom:10px}
+.exercise .panel{padding:11px 13px 9px}.exercise .grey .panel{margin-bottom:4px}
+.exercise .panel h3{margin-bottom:7px}
+.exercise .list button{min-height:48px;padding-block:6px;line-height:1.22}
+.exercise .phone .panel .phone-btn,.exercise .phone .phone-btn{min-height:50px;margin-top:10px}
+.exercise .composer{margin-top:8px;padding:7px}.exercise .composer p{margin:1px 6px 0;line-height:1.3}.exercise .composer{gap:6px}.exercise .composer .phone-btn{min-height:48px;margin:0}
+.exercise .answer{line-height:1.36;min-height:0}
+.exercise .panel .found{margin-top:8px}
+.exercise .two button{min-height:78px;gap:5px;padding:8px 6px}
+.exercise .profile{padding:6px 0 10px}
+}
+@media (max-width:800px){.exercise{min-height:0!important}.exercise .phone .display{min-height:clamp(380px,calc(100dvh - 210px),450px)}}
+.nav-back{font-style:normal}.back span span{text-transform:lowercase}
+.karin-switch{margin-bottom:14px}.karin-switch .karin-face{width:32px;height:32px;font-size:1rem}
+/* En rad med fyra knappar överst */
+@media (max-width:800px){
+main:has(.exercise){position:relative}
+.exercise-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));min-height:56px;align-items:stretch}
+.nav-back{display:none}.back span span{text-transform:capitalize}
+.exercise-nav .back,.nav-help,.exercise .karin-row .karin,.exercise .task .hint{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;width:100%;min-height:54px;margin:0;padding:3px 0;border-radius:14px;background:none;box-shadow:none;color:var(--strong);font-size:1rem;font-weight:650;line-height:1.1;text-align:center;white-space:nowrap}
+.exercise-nav .back{grid-column:1}.nav-help{grid-column:4;grid-row:1}
+.exercise .karin-row{position:absolute;top:0;left:calc(16px + (100% - 32px)*.25);width:calc((100% - 32px)*.25);margin:0}
+.exercise .task .hint-panel{display:contents}.exercise .task .hint{position:absolute;top:0;left:calc(16px + (100% - 32px)*.5);width:calc((100% - 32px)*.25)}
+.exercise-nav svg,.exercise .task .hint svg{width:24px;height:24px}.exercise .karin-face{width:26px;height:26px;font-size:.92rem}
+.exercise .visible-hint #hint{flex:1 0 100%;margin:6px 0 0;padding:9px 13px;border-radius:14px;background:#fff3cf;color:#3d2c00}
+.exercise .task h2{min-height:0}.exercise:has(.s-ai) .task h2{min-height:2.52em}
+.exercise .phone{padding:6px}.exercise .phone-status{min-height:30px;padding-top:3px}
+.exercise .phone .display{min-height:clamp(380px,calc(100dvh - 176px),480px)}
+.exercise .thread{min-height:38px;padding-bottom:4px}
+}
+@media (max-width:800px){.exercise .edit .word{padding:5px 10px}.exercise .edit{padding:7px}.exercise .panel>.found:first-child{margin-top:0}}
+@media (max-width:800px){.exercise .s-judge:has(.answer) .message-date{height:0;margin:6px 0 0;overflow:hidden}.exercise .s-judge .message-date{margin-block:6px}}
+@media (max-width:800px){.exercise .home-line{display:none}.exercise .phone-view{padding-bottom:10px!important}.exercise .display:has(.phone-nav) .phone-view{padding-bottom:4px!important}.exercise button.thread{min-height:48px;padding-block:3px}}
+@media (max-width:800px){
+.exercise .request-card{padding:9px 12px;line-height:1.32}.exercise .request-card .app-icon{width:34px;height:34px;margin:0 auto 4px}.exercise .request-card .app-icon svg{width:22px;height:22px}.exercise .request-card strong+p{margin-top:3px}.exercise .request-card b{margin-top:0;font-size:1.5rem}
+.exercise .phone-view h3.big{margin:4px 4px 7px;font-size:1.3rem}
+.exercise .panel-head{flex-wrap:wrap}.exercise .panel-head h3{margin-left:2px}.exercise .helper{padding:0 4px;gap:4px;white-space:nowrap;min-height:48px;margin-block:-6px}
+.exercise .phone-view:not(.s-ringing) .call-top{margin:4px 0 8px!important;padding-top:0}.exercise .phone-view:not(.s-ringing) .call-top .call-icon{width:44px;height:44px;margin-bottom:5px}.exercise .call-top .call-icon svg{width:23px}
+.exercise .speech{padding:11px 14px;line-height:1.38}.exercise .call-actions{margin-bottom:4px;padding-top:8px}
+.exercise .phone-nav{padding-block:5px 8px}
+.exercise .profile .person.large,.exercise .profile .avatar.large{width:46px;height:46px}.exercise .profile h3{margin-top:4px;font-size:1.25rem}
+.exercise .fact{padding:9px 14px}.exercise .row{min-height:56px;padding-block:7px}
+.exercise :is(.s-sms,.s-judge){padding-bottom:0!important}.exercise :is(.s-sms,.s-judge) .panel{padding-bottom:13px}
+.exercise .case>*{margin-block:0 6px}.exercise .advice{margin-bottom:8px;line-height:1.32}
+}
+@media (max-width:800px){.exercise .request-card>:first-child:has(svg){display:none}.exercise .fact{line-height:1.28;padding-block:7px}.exercise .s-contact .phone-btn{margin-top:8px}}
+@media (max-width:800px){.exercise .s-sms>div.thread{min-height:26px;padding-bottom:2px}.exercise .s-sms>div.thread .person{display:none}.exercise .s-sms>div.thread+.message-date{margin-top:5px}.exercise .s-sms .answer{line-height:1.3}.exercise .s-sms .panel:has(.answer){padding-block:9px 9px}}
+.art-2{background-image:url(/motivb.webp)}
+.app-icon.green svg.solid{fill:none}

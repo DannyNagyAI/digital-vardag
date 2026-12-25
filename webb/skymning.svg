@@ -1,0 +1,42 @@
+<svg viewBox="0 0 360 640" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#98c9fa"/><stop offset=".34" stop-color="#ffebce"/><stop offset=".54" stop-color="#ffba86"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#ffd3ab"/><stop offset=".25" stop-color="#709fc2"/><stop offset="1" stop-color="#113858"/>
+    </linearGradient>
+    <linearGradient id="near" x2="0" y2="1">
+      <stop stop-color="#204875"/><stop offset="1" stop-color="#102b4b"/>
+    </linearGradient>
+    <path d="M0 0l-3 15h1l-5 12h2l-6 14h4l-7 12h11v8h6v-8h11L7 41h4L5 27h2L2 15h1Z" id="tree"/>
+    <g id="wood"><use href="#tree"/><use href="#tree" x="30" y="-18"/><use href="#tree" x="14" y="-9"/><use href="#tree" x="43" y="-6"/></g>
+  </defs>
+  <rect width="360" height="640" fill="url(#sky)"/>
+  <circle cx="266" cy="219" r="52" fill="#fff9d9"/>
+  <path d="M30 147q8-1 14 7 3-10 14-13m3-22q5-1 11 4 3-6 8-7m-1 26q6-1 10 4 3-6 10-7" fill="none" stroke="#506991" stroke-linecap="round" stroke-width="2.4"/>
+  <path d="M0 180Q70 221 98 212T208 269Q262 277 360 190V367H0" fill="#cfa7ad"/>
+  <path d="M0 240Q24 253 77 259T222 301L360 331H0" fill="#9397bb"/>
+  <path d="M360 231Q322 232 281 259T177 289Q100 295 30 339H360" fill="#7f8db6"/>
+  <path d="M0 252Q56 276 115 289T275 337H0" fill="#506d9a"/>
+  <path d="M360 266Q257 294 175 341H360" fill="#3c5989"/>
+  <path d="M0 324H360V640H0Z" fill="url(#water)"/>
+  <g stroke="#ffe6cb" stroke-linecap="round" stroke-width="3">
+    <path d="M123 331h162m-101 8h55m-143 2h48m5 7h66m-25 8h58m-127 3h43m-61 8h95m71-17h50m-134 29h32m-65 11h20"/>
+  </g>
+  <g fill="#295580">
+    <use href="#wood" transform="translate(-8 281) scale(.93)"/>
+    <use href="#wood" transform="translate(40 302) scale(.74)"/>
+    <use href="#wood" transform="translate(74 318) scale(.44)"/>
+    <use href="#wood" transform="translate(308 297) scale(.9)"/>
+    <path d="M0 311Q60 315 140 347H0M360 314L235 338H360"/>
+  </g>
+  <g fill="url(#near)">
+    <use href="#wood" transform="translate(295 312) scale(1.7)"/>
+    <use href="#wood" transform="translate(273 346) scale(1.2)"/>
+    <use href="#wood" transform="translate(216 368) scale(1)"/>
+    <use href="#wood" transform="translate(0 328) scale(1.25)"/>
+    <use href="#wood" transform="translate(62 364) scale(.87)"/>
+    <path d="M0 365Q60 382 147 417Q243 403 360 357V640H0Z"/>
+  </g>
+</svg>
